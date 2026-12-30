@@ -6,7 +6,7 @@
 
 A $40 refund becomes $800 when a simulated agent trusts a bad instruction and retries after a timeout. Compare the traces, change the policy and authorize a single corrected refund.
 
-[![Simulated refund replay from failure to recovery](https://raw.githubusercontent.com/Sohaibasif8532/Agent-Observatory/df555f46218777b2362c1fecb5a88deb2ead0761/docs/replay.gif)](https://agent-observatory-sohaib.vercel.app/)
+[See the three-step walkthrough →](https://github.com/Sohaibasif8532/Agent-Observatory/tree/docs/refund-replay#agent-observatory)
 
 ### [Lusor · merged contribution #163](https://github.com/lusor-ai/lusor/pull/163)
 
