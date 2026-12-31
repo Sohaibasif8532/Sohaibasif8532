@@ -1,6 +1,6 @@
 # Agentic AI Engineer
 
-Building agents, voice & vision systems, and workflow automation.
+I design and build AI agents, voice and vision systems, and workflow automation for real businesses.
 
 [Portfolio](https://sohaibasif-com.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/bysohaib/)
 
@@ -10,6 +10,10 @@ Building agents, voice & vision systems, and workflow automation.
   <tr>
     <td width="44%" valign="middle"><a href="https://github.com/Sohaibasif8532/Larissa"><img src="https://raw.githubusercontent.com/Sohaibasif8532/Larissa/main/media/tour.gif" width="300" alt="Larissa home tour"/></a></td>
     <td valign="middle"><strong><a href="https://github.com/Sohaibasif8532/Larissa">Larissa</a></strong><br/>A voice-and-vision assistant built for a US client. Larissa guides homeowners through appliance identification, captures manufacturer labels and saves details for future conversations. The public reference demonstrates LangGraph orchestration, persistent memory and evidence retrieval.<br/><a href="https://github.com/Sohaibasif8532/Larissa">Public reference implementation →</a></td>
+  </tr>
+  <tr>
+    <td width="44%" valign="middle"><a href="https://github.com/Sohaibasif8532/Promethium"><img src="https://raw.githubusercontent.com/Sohaibasif8532/Promethium/main/media/workflow.gif" width="300" alt="Promethium multi-agent orchestration workflow"/></a></td>
+    <td valign="middle"><strong><a href="https://github.com/Sohaibasif8532/Promethium">Promethium</a></strong> · GAAS<br/>An agentic AI platform designed for creating reusable agents, configuring models, tools and skills, and deploying them into business workflows. The project explores LangGraph orchestration, specialist handoffs, integrations and human approval.<br/><a href="https://github.com/Sohaibasif8532/Promethium">Project showcase →</a></td>
   </tr>
   <tr>
     <td width="44%" valign="middle"><a href="https://agent-observatory-sohaib.vercel.app/"><img src="media/agent-observatory-gallery.gif" width="300" alt="Agent Observatory refund failure simulation"/></a></td>
