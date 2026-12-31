@@ -22,7 +22,7 @@ An interactive agent failure simulator. Replay the decisions, test safeguards an
 
 ### [Lusor](https://github.com/lusor-ai/lusor/pull/163) · Open source
 
-<a href="https://github.com/lusor-ai/lusor/pull/163"><img src="media/lusor.gif" width="640" alt="Illustrated replay of Android emulator tests: correcting a card ID while preserving its original QR payload"/></a>
+<a href="https://github.com/lusor-ai/lusor/pull/163"><img src="media/lusor-compact.gif" width="500" alt="Illustrated replay of Android emulator tests: correcting a card ID while preserving its original QR payload"/></a>
 
 Merged [PR #163](https://github.com/lusor-ai/lusor/pull/163) to preserve QR values during card ID correction. My [Android screen-tree bug report](https://github.com/lusor-ai/lusor/issues/164) was credited in [v0.7.19](https://github.com/lusor-ai/lusor/releases/tag/v0.7.19).
 
