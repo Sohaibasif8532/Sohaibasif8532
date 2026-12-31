@@ -1,15 +1,28 @@
-# Agent engineering & Android testing
+# Sohaib Asif
+
+**Agentic AI Engineer · AI products & workflow automation**
+
+I build AI agents and software for real client workflows, from voice and vision assistants to automated business processes. My background in UI/UX helps me bring those systems into products people can actually use.
 
 [Portfolio](https://sohaibasif-com.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/bysohaib/)
 
-### [Agent Observatory](https://github.com/Sohaibasif8532/Agent-Observatory) · [Run the demo ↗](https://agent-observatory-sohaib.vercel.app/)
+## Selected work
 
-A $40 refund becomes $800 when a simulated agent trusts a bad instruction and retries after a timeout. Compare the traces, change the policy and authorize a single corrected refund.
+### [Larissa](https://github.com/Sohaibasif8532/Larissa)
+A voice-and-vision home assistant developed for a US client. It guides homeowners through appliance identification and remembers appliance details for future conversations.
 
-[See the three-step walkthrough →](https://github.com/Sohaibasif8532/Agent-Observatory/tree/docs/refund-replay#agent-observatory)
+The public reference implementation demonstrates LangGraph orchestration, human approval, persistent memory, evidence retrieval and automated tests using synthetic data.
 
-### [Lusor · merged contribution #163](https://github.com/lusor-ai/lusor/pull/163)
+### [Agent Observatory](https://github.com/Sohaibasif8532/Agent-Observatory) · [Live demo](https://agent-observatory-sohaib.vercel.app/)
+An interactive simulation of an agent making an $800 mistake on a $40 refund. Inspect its decisions, compare safeguards and recover the workflow without duplicate payments.
 
-I tested a Catima card edit on Android and decoded the saved QR locally to verify when changing the displayed ID also changed the barcode.
+### [Lusor](https://github.com/lusor-ai/lusor/pull/163) · Open source
+Contributed an Android app skill to preserve a card's QR payload when its displayed ID changes. Independently verified the behavior on Android and [reported a screen-tree bug](https://github.com/lusor-ai/lusor/issues/164) credited in [v0.7.19](https://github.com/lusor-ai/lusor/releases/tag/v0.7.19).
 
-I also [reported a visible dropdown missing from the Android screen tree](https://github.com/lusor-ai/lusor/issues/164). The [v0.7.19 release notes](https://github.com/lusor-ai/lusor/releases/tag/v0.7.19) credit my report.
+## How I work
+
+Python · LangGraph · LangChain · PostgreSQL · React · Railway
+
+I use Claude Code and Codex to build and iterate, with automated tests, evaluations and CodeRabbit to verify the work.
+
+Currently completing my BS in Artificial Intelligence. Open to AI engineering and agentic product development opportunities.
