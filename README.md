@@ -13,7 +13,7 @@ I design and build AI agents, voice and vision systems, and workflow automation 
   </tr>
   <tr>
     <td width="44%" valign="middle"><a href="https://github.com/Sohaibasif8532/Promethium"><img src="https://raw.githubusercontent.com/Sohaibasif8532/Promethium/main/media/workflow.gif" width="300" alt="Promethium multi-agent orchestration workflow"/></a></td>
-    <td valign="middle"><strong><a href="https://github.com/Sohaibasif8532/Promethium">Promethium</a></strong> · GAAS<br/>An agentic AI platform designed for creating reusable agents, configuring models, tools and skills, and deploying them into business workflows. The project explores LangGraph orchestration, specialist handoffs, integrations and human approval.<br/><a href="https://github.com/Sohaibasif8532/Promethium">Project showcase →</a></td>
+    <td valign="middle"><strong><a href="https://github.com/Sohaibasif8532/Promethium">Promethium</a></strong> · GAAS<br/>Generative Agents as a Service: design reusable agents, configure models, skills and tools, then deploy them into business workflows. The runnable reference demonstrates LangGraph orchestration, QA retries, durable state and human approval.<br/><a href="https://github.com/Sohaibasif8532/Promethium">Public reference implementation →</a></td>
   </tr>
   <tr>
     <td width="44%" valign="middle"><a href="https://agent-observatory-sohaib.vercel.app/"><img src="media/agent-observatory-gallery.gif" width="300" alt="Agent Observatory refund failure simulation"/></a></td>
